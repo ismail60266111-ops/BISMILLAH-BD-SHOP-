@@ -1,2 +1,2 @@
-# BISMILLAH-BD-SHOP-
-Official website of BISMILLAH BD SHOP
+# -BD-SHOP-
+Official website of BD SHOP
